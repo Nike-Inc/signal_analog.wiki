@@ -1,0 +1,1 @@
+Trusted Committers are members of the community that have demonstrated an interest in the long-term success of the project.
