@@ -11,8 +11,8 @@ Versions are managed by the `bumpversion` tool (installed as part of `requiremen
 2. Make sure CHANGELOG.md is up to date with the changes you are releasing
 3. Run `bumpversion` with the appropriate segment (e.g. `major`, `minor`, `patch`)
 4. Push the commit+tag to GitHub. Travis will build and deploy to PyPI
-  - [PyPI page for signal_analog][pypi-sa]
-  - Make sure you're also pushing tags to GitHub, otherwise the release build won't run!
+    - [PyPI page for signal_analog][pypi-sa]
+    - Make sure you're also pushing tags to GitHub, otherwise the release build won't run!
 
 [SemVer]: https://semver.org/
 [@signal_analog]: https://github.com/orgs/Nike-Inc/teams/signal-analog
