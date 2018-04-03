@@ -2,7 +2,7 @@ The following document contains instructions for releasing new versions of `sign
 
 ## Versions
 
-Versions are managed by the `bumpversion` tool (installed as part of `requirements_dev.txt`). We increment versions for every published released according to the guidelines in the [SemVer] documentation.
+Versions are managed by the `bumpversion` tool (installed as part of `requirements_dev.txt`). We increment versions for every published release according to the guidelines in the [SemVer] documentation.
 
 ## Release Instructions
 
