@@ -1,1 +1,1 @@
-Copyright (c) Nike, Inc. 2018
+Copyright (c) Nike, Inc. 2018-2019
