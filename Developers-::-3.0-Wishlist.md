@@ -4,6 +4,7 @@ What should we include in the 3.0 release of signal-analog?
 - Charts should enforce that published `Data` statements in a `Program` are assigned to an upper case variable
   - i.e. `Data('foo').publish(label='c')` or `Data('foo').publish()` should no longer be allowed
     - Instead it might look like `Assign('A', Data('foo').publish(label='A'))`
+    - Could also be implemented as a `Program` validation method
   - *Why?* this will automatically promoted v2 charts to the "lego-brick" builder ui and makes it easy for new users to understand how their SignalFlow programs are translated to the UI
 
 - Remove py2 support
